@@ -16,7 +16,7 @@ void main() {
       os: 'Android 16',
     );
     final query = url.queryParameters;
-    expect(url.path, '/hiddify/hiddify-app/issues/new');
+    expect(url.path, '/akimar13/akivpn/issues/new');
     expect(query['template'], 'bug_report.yaml');
     expect(query['title'], '[Crash]: panic: runtime error: index out of range [3] with length 3');
     expect(query['problem'], 'AKIVPN crashed: ${crash.headline}');

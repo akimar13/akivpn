@@ -68,7 +68,8 @@ void main() {
         badge: DesktopBadgeStatus.none,
         mode: ServiceMode.tun.presentShort(t),
       );
-      expect(tooltip, isNot(contains(t.pages.settings.inbound.shortServiceModes.tun)));
+      // in brackets, as the connected tooltip shows it: the app's own name contains "VPN"
+      expect(tooltip, isNot(contains('(${t.pages.settings.inbound.shortServiceModes.tun})')));
     });
   });
 }
