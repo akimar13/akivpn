@@ -10,7 +10,7 @@ const _logo = 'assets/images/logo.svg';
 const _light = Color(0xFFFBF8FF);
 const _dark = Color(0xFF121318);
 
-/// The native splash, the Hiddify logo on the app's background, from the tap until the app shows its first
+/// The native splash, the AKIVPN logo on the app's background, from the tap until the app shows its first
 /// screen. Removed once: removing it twice fails an assertion.
 ///
 /// Desktop has no native splash: the window is shown during bootstrap, long before the app's first screen,

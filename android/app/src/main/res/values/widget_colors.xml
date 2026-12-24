@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- The home screen widget's colors: the app's Material scheme from its brand blue
-     (lib/core/theme/app_theme.dart). Night versions in values-night. The Hi mark's and the
+     (lib/core/theme/app_theme.dart). Night versions in values-night. The shield mark's and the
      ping's colors are set from code and read well on both. -->
 <resources>
     <color name="widget_surface">#FBF8FF</color>

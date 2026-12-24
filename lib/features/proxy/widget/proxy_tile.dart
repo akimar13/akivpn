@@ -17,7 +17,6 @@ import 'package:hiddify/features/proxy/widget/insecure_proxy.dart';
 import 'package:hiddify/features/proxy/widget/proxy_type_label.dart';
 import 'package:hiddify/features/proxy/widget/server_upgrade.dart';
 import 'package:hiddify/features/proxy/widget/upload_speed.dart';
-import 'package:hiddify/gen/assets.gen.dart';
 import 'package:hiddify/hiddifycore/generated/v2/hcore/hcore.pb.dart';
 import 'package:hiddify/utils/custom_loggers.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
@@ -105,7 +104,7 @@ class ProxyTile extends HookConsumerWidget with PresLogger {
       child: !showPing
           ? const SizedBox.shrink()
           : testing
-          ? _Signal(_Logo.loading(colors.accent))
+          ? _Signal(_Bars.loading(colors.accent))
           : _ping(context, state, style, colors, t, arrived: arrived),
     );
 
@@ -244,16 +243,16 @@ class ProxyTile extends HookConsumerWidget with PresLogger {
       ProxyRowState.ready => pop(
         number
             ? _PingNumber(delay, color: delayColor(context, delay))
-            : _Signal(_Logo.lit(delayColor(context, delay), bars: delay < 300 ? 3 : (delay < 800 ? 2 : 1))),
+            : _Signal(_Bars.lit(delayColor(context, delay), bars: delay < 300 ? 3 : (delay < 800 ? 2 : 1))),
         450.ms,
       ),
       ProxyRowState.pingFailed => pop(
         number
             ? Icon(Icons.close_rounded, size: 18, color: colors.red)
-            : _Signal(_Logo.lit(colors.red, bars: 0), badge: _Badge(colors.red, Icons.close_rounded)),
+            : _Signal(_Bars.lit(colors.red, bars: 0), badge: _Badge(colors.red, Icons.close_rounded)),
         350.ms,
       ),
-      ProxyRowState.untested => _Signal(_Logo.loading(colors.wait)),
+      ProxyRowState.untested => _Signal(_Bars.loading(colors.wait)),
       // asleep: nothing is coming, so nothing moves. Its last ping stays, dim, beside the moon
       // icon: of this run, else of the one before; a tap on it wakes and tests it
       ProxyRowState.resting => Tooltip(
@@ -270,14 +269,14 @@ class ProxyTile extends HookConsumerWidget with PresLogger {
           ],
         ),
       ),
-      ProxyRowState.connecting || ProxyRowState.registering => _Signal(_Logo.loading(colors.accent)),
+      ProxyRowState.connecting || ProxyRowState.registering => _Signal(_Bars.loading(colors.accent)),
       ProxyRowState.searching => _Searching(colors.accent),
       // number style: the last ping stays, faded, while the flag wears the badge
       ProxyRowState.reconnecting when number =>
         delay > 0 && delay < 65535
             ? Opacity(opacity: .4, child: _PingNumber(delay, color: delayColor(context, delay)))
             : const SizedBox.shrink(),
-      ProxyRowState.reconnecting => _Signal(_Logo.loading(colors.amber), badge: _Badge(colors.amber, null)),
+      ProxyRowState.reconnecting => _Signal(_Bars.loading(colors.amber), badge: _Badge(colors.amber, null)),
       ProxyRowState.failed => pop(
         Text(
           t.pages.proxies.status.failed,
@@ -510,14 +509,14 @@ class _PinBadge extends StatelessWidget {
   }
 }
 
-/// The Hiddify logo as the signal: its three columns light like a phone's three bars.
-class _Logo extends StatelessWidget {
-  const _Logo(this.colors);
+/// The signal: three rising bars that light like a phone's.
+class _Bars extends StatelessWidget {
+  const _Bars(this.colors);
   final List<Color> colors;
 
   /// The first [bars] columns in [color], the rest faint.
-  factory _Logo.lit(Color color, {required int bars}) =>
-      _Logo([for (var b = 0; b < 3; b++) if (b < bars) color else color.withValues(alpha: .25)]);
+  factory _Bars.lit(Color color, {required int bars}) =>
+      _Bars([for (var b = 0; b < 3; b++) if (b < bars) color else color.withValues(alpha: .25)]);
 
   /// Waiting: the columns light up in turn, then dim in turn. Their size never changes. A slow
   /// loop: a page of rows waiting for their first ping should read as calm, not busy.
@@ -530,44 +529,28 @@ class _Logo extends StatelessWidget {
         return up * (1 - down);
       }
 
-      return _Logo([for (var b = 0; b < 3; b++) color.withValues(alpha: .25 + .65 * lit(b))]);
+      return _Bars([for (var b = 0; b < 3; b++) color.withValues(alpha: .25 + .65 * lit(b))]);
     },
   );
 
   static const size = 13.0;
 
-  // where the logo's columns split, as parts of its width (assets/images/logo.svg, 64 wide)
-  static const _cuts = [0.0, 17.6 / 64, 45.6 / 64, 1.0];
-
   @override
   Widget build(BuildContext context) => SizedBox.square(
     dimension: size,
-    child: Stack(
+    child: Row(
+      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+      crossAxisAlignment: CrossAxisAlignment.end,
       children: [
         for (var b = 0; b < 3; b++)
-          ClipRect(
-            clipper: _ColumnClip(_cuts[b], _cuts[b + 1]),
-            child: Assets.images.logo.svg(
-              width: size,
-              height: size,
-              colorFilter: ColorFilter.mode(colors[b], BlendMode.srcIn),
-            ),
+          Container(
+            width: 3.4,
+            height: size * const [.45, .72, 1.0][b],
+            decoration: BoxDecoration(color: colors[b], borderRadius: const BorderRadius.all(Radius.circular(1))),
           ),
       ],
     ),
   );
-}
-
-class _ColumnClip extends CustomClipper<Rect> {
-  const _ColumnClip(this.from, this.to);
-  final double from;
-  final double to;
-
-  @override
-  Rect getClip(Size size) => Rect.fromLTRB(size.width * from, 0, size.width * to, size.height);
-
-  @override
-  bool shouldReclip(_ColumnClip old) => old.from != from || old.to != to;
 }
 
 /// Searching: a magnifier circling slowly.
