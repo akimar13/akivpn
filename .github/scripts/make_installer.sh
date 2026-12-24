@@ -9,9 +9,9 @@ set -euo pipefail
 dir=$1 tag=$2
 here=$(cd "$(dirname "$0")/../.." && pwd)
 sums=""
-names=(Hiddify-MacOS.dmg)
+names=(AKIVPN-MacOS.dmg)
 for arch in x64 arm64; do
-  names+=("Hiddify-Linux-$arch.AppImage" "Hiddify-Debian-$arch.deb" "Hiddify-rpm-$arch.rpm")
+  names+=("AKIVPN-Linux-$arch.AppImage" "AKIVPN-Debian-$arch.deb" "AKIVPN-rpm-$arch.rpm")
 done
 for name in "${names[@]}"; do
   f=$(find "$dir" -name "$name" -type f -print -quit)

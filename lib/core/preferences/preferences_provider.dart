@@ -56,5 +56,5 @@ const _portablePrefix = 'portable.';
 File? _installedWindowsPreferences() {
   final appData = Platform.environment['APPDATA'];
   if (appData == null) return null;
-  return File(p.join(appData, 'Hiddify', 'hiddify', FilePreferencesStore.fileName));
+  return File(p.join(appData, 'AKIVPN', 'AKIVPN', FilePreferencesStore.fileName));
 }

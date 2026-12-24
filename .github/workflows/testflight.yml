@@ -79,14 +79,14 @@ jobs:
       - name: Check which builds are there
         id: found
         run: |
-          if [[ -f out/Hiddify-iOS.ipa ]]; then
-            ls -la out/Hiddify-iOS.ipa
+          if [[ -f out/AKIVPN-iOS.ipa ]]; then
+            ls -la out/AKIVPN-iOS.ipa
             echo "ios=true" >> "$GITHUB_OUTPUT"
           else
             echo "No iOS IPA artifact; skipping its TestFlight upload."
           fi
-          if [[ -f out/Hiddify-MacOS-AppStore.pkg ]]; then
-            ls -la out/Hiddify-MacOS-AppStore.pkg
+          if [[ -f out/AKIVPN-MacOS-AppStore.pkg ]]; then
+            ls -la out/AKIVPN-MacOS-AppStore.pkg
             echo "macos=true" >> "$GITHUB_OUTPUT"
           else
             echo "No macOS App Store pkg artifact; skipping its TestFlight upload."
@@ -99,14 +99,14 @@ jobs:
         if: steps.found.outputs.ios == 'true' && env.UPLOAD_AUTH == 'apple-id'
         run: |
           set -o pipefail
-          bash .github/scripts/upload_testflight.sh ios out/Hiddify-iOS.ipa 2>&1 | tee "$RUNNER_TEMP/ios-upload.log"
+          bash .github/scripts/upload_testflight.sh ios out/AKIVPN-iOS.ipa 2>&1 | tee "$RUNNER_TEMP/ios-upload.log"
 
       - name: Upload the iOS IPA (API key)
         id: ios-api-key
         if: steps.found.outputs.ios == 'true' && env.UPLOAD_AUTH == 'api-key'
         uses: Apple-Actions/upload-testflight-build@665328adbecbc3ad929d3da710696d928b8a7ba9 # v5.9.0
         with:
-          app-path: out/Hiddify-iOS.ipa
+          app-path: out/AKIVPN-iOS.ipa
           app-type: ios
           issuer-id: ${{ secrets.APPSTORE_ISSUER_ID }}
           api-key-id: ${{ secrets.APPSTORE_API_KEY_ID }}
@@ -129,7 +129,7 @@ jobs:
             echo "The upload failed for another reason; nothing to record."
             exit 0
           fi
-          unzip -p out/Hiddify-iOS.ipa 'Payload/*.app/Info.plist' > "$RUNNER_TEMP/Info.plist"
+          unzip -p out/AKIVPN-iOS.ipa 'Payload/*.app/Info.plist' > "$RUNNER_TEMP/Info.plist"
           version="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$RUNNER_TEMP/Info.plist")"
           build="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$RUNNER_TEMP/Info.plist")"
           tag="ios-build/$version/$build"
@@ -149,14 +149,14 @@ jobs:
         if: ${{ !cancelled() && steps.found.outputs.macos == 'true' && env.UPLOAD_AUTH == 'apple-id' }}
         run: |
           set -o pipefail
-          bash .github/scripts/upload_testflight.sh macos out/Hiddify-MacOS-AppStore.pkg 2>&1 | tee "$RUNNER_TEMP/macos-upload.log"
+          bash .github/scripts/upload_testflight.sh macos out/AKIVPN-MacOS-AppStore.pkg 2>&1 | tee "$RUNNER_TEMP/macos-upload.log"
 
       - name: Upload the Mac App Store pkg (API key)
         id: macos-api-key
         if: ${{ !cancelled() && steps.found.outputs.macos == 'true' && env.UPLOAD_AUTH == 'api-key' }}
         uses: Apple-Actions/upload-testflight-build@665328adbecbc3ad929d3da710696d928b8a7ba9 # v5.9.0
         with:
-          app-path: out/Hiddify-MacOS-AppStore.pkg
+          app-path: out/AKIVPN-MacOS-AppStore.pkg
           app-type: macos
           backend: altool
           issuer-id: ${{ secrets.APPSTORE_ISSUER_ID }}
@@ -179,7 +179,7 @@ jobs:
             echo "The upload failed for another reason; nothing to record."
             exit 0
           fi
-          pkgutil --expand-full out/Hiddify-MacOS-AppStore.pkg "$RUNNER_TEMP/macos-pkg"
+          pkgutil --expand-full out/AKIVPN-MacOS-AppStore.pkg "$RUNNER_TEMP/macos-pkg"
           plist="$(find "$RUNNER_TEMP/macos-pkg" -path '*/Hiddify.app/Contents/Info.plist' -print -quit)"
           [ -n "$plist" ] || { echo "::error::no Hiddify.app/Contents/Info.plist in the pkg"; exit 1; }
           version="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$plist")"

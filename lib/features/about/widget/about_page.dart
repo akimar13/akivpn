@@ -142,7 +142,8 @@ class AboutPage extends HookConsumerWidget {
                   await UriUtils.tryLaunch(Uri.parse(Constants.githubUrl));
                 },
               ),
-              ListTile(
+              if (Constants.ownTelegramChannel)
+                ListTile(
                 title: Text(t.pages.about.telegramChannel),
                 trailing: const Icon(Icons.open_in_new_rounded),
                 onTap: () async {

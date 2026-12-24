@@ -6,6 +6,7 @@ import 'package:hiddify/core/app_info/app_info_provider.dart';
 import 'package:hiddify/core/directories/directories_provider.dart';
 import 'package:hiddify/core/localization/translations.dart';
 import 'package:hiddify/core/model/app_info_entity.dart';
+import 'package:hiddify/core/model/constants.dart';
 import 'package:hiddify/core/model/directories.dart';
 import 'package:hiddify/core/model/environment.dart';
 import 'package:hiddify/core/preferences/preferences_provider.dart';
@@ -25,6 +26,8 @@ void main() {
   late SharedPreferences preferences;
 
   setUp(() async {
+    Constants.ownReportChannels = true;
+    addTearDown(() => Constants.ownReportChannels = false);
     t = await AppLocale.en.build();
     SharedPreferences.setMockInitialValues({});
     preferences = await SharedPreferences.getInstance();
@@ -68,6 +71,15 @@ void main() {
   ButtonStyleButton button(WidgetTester tester, String label) => tester.widget(
     find.ancestor(of: find.text(label), matching: find.bySubtype<ButtonStyleButton>()).first,
   );
+
+  testWidgets("leaves out Hiddify's bot and mail address while AKIVPN has none of its own", (tester) async {
+    Constants.ownReportChannels = false;
+    await showSendPage(tester);
+
+    expect(find.text('Telegram'), findsNothing);
+    expect(find.text(t.dialogs.crashReport.email), findsNothing);
+    expect(find.text('GitHub'), findsOneWidget);
+  });
 
   testWidgets('on a phone the bot is started first, then the report is sent or downloaded (#3024)', (tester) async {
     const launcher = MethodChannel('plugins.flutter.io/url_launcher');

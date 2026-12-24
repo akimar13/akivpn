@@ -48,7 +48,7 @@ jobs:
         run: |
           mkdir -p apks
           for a in arm64 arm7 x86_64 universal; do
-            gh release download "$TAG" -R "$GITHUB_REPOSITORY" -p "Hiddify-Android-$a.apk" -D apks
+            gh release download "$TAG" -R "$GITHUB_REPOSITORY" -p "AKIVPN-Android-$a.apk" -D apks
           done
           ls -la apks
 

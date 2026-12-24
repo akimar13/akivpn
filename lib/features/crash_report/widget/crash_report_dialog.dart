@@ -174,7 +174,7 @@ class _ReportDialogState extends ConsumerState<_ReportDialog> {
 
   /// On the second page: the report is being made, or is made.
   var _sending = false;
-  var _channel = ReportChannel.telegram;
+  var _channel = Constants.ownReportChannels ? ReportChannel.telegram : ReportChannel.github;
 
   /// What leaves the device, as the core made it: the generic metadata to read, the sensitive part
   /// encrypted to the build's key (in the clear in a build without one).
@@ -475,15 +475,17 @@ class _ReportDialogState extends ConsumerState<_ReportDialog> {
         const SizedBox(height: 18),
         _DestinationPicker(
           selected: _channel,
-          recommended: ReportChannel.telegram,
+          recommended: Constants.ownReportChannels ? ReportChannel.telegram : ReportChannel.github,
           recommendedLabel: r.recommended,
           // a report on its way to Hiddify stays there
           onChanged: uploading ? null : (channel) => setState(() => _channel = channel),
           options: [
-            (channel: ReportChannel.telegram, icon: Icons.send_rounded, label: 'Telegram'),
+            if (Constants.ownReportChannels)
+              (channel: ReportChannel.telegram, icon: Icons.send_rounded, label: 'Telegram'),
             if (DiagnosticsSender.available)
               (channel: ReportChannel.hiddify, icon: Icons.cloud_upload_outlined, label: 'Hiddify'),
-            (channel: ReportChannel.email, icon: Icons.mail_outline_rounded, label: r.email),
+            if (Constants.ownReportChannels)
+              (channel: ReportChannel.email, icon: Icons.mail_outline_rounded, label: r.email),
             (channel: ReportChannel.github, icon: Icons.code_rounded, label: 'GitHub'),
             (channel: ReportChannel.local, icon: Icons.devices_rounded, label: r.localOnly),
           ],
@@ -1518,7 +1520,7 @@ Uri githubIssueUrl({
       if (text.isNotEmpty)
         'problem': text.length > 1500 ? '${text.substring(0, 1500)}…' : text
       else if (crash != null)
-        'problem': closedByDevice ? crash.headline : 'Hiddify crashed: ${crash.headline}',
+        'problem': closedByDevice ? crash.headline : 'AKIVPN crashed: ${crash.headline}',
       if (crash != null) 'logs': crash.text,
       'additional': 'Diagnostics report:\n',
     },

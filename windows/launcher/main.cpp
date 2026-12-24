@@ -62,8 +62,8 @@ int APIENTRY wWinMain(_In_ HINSTANCE, _In_opt_ HINSTANCE, _In_ wchar_t*, _In_ in
 
   const DWORD error = GetLastError();
   if (error == ERROR_CANCELLED) return 1;  // the UAC prompt was refused
-  const std::wstring message = L"Hiddify could not be started:\n" + app +
+  const std::wstring message = L"AKIVPN could not be started:\n" + app +
                                L"\n\nKeep this file next to the \"app\" folder from the same zip.";
-  MessageBoxW(nullptr, message.c_str(), L"Hiddify", MB_OK | MB_ICONERROR);
+  MessageBoxW(nullptr, message.c_str(), L"AKIVPN", MB_OK | MB_ICONERROR);
   return 1;
 }

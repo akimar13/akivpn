@@ -321,8 +321,8 @@ windows-release: windows-zip-release windows-exe-release windows-msix-release
 windows-validate:
 	flutter build windows --release --target $(TARGET) $(BUILD_ARGS)
 
-# The portable zip unpacks to Hiddify\Hiddify.exe (windows/launcher) and Hiddify\app\ (the
-# Release tree); the app keeps its data in Hiddify\data, so a new release replaces only app\.
+# The portable zip unpacks to AKIVPN\AKIVPN.exe (windows/launcher) and AKIVPN\app\ (the
+# Release tree); the app keeps its data in AKIVPN\data, so a new release replaces only app\.
 WINDOWS_PORTABLE_LAUNCHER=build/windows/x64/launcher/Release/HiddifyPortableLauncher.exe
 
 windows-zip-release:
@@ -344,16 +344,16 @@ windows-zip-release:
 	$(YELLOW)Post-processing Windows portable$(DONE); \
 	cd "$$ZIP_DIR"; \
 	$(BLUE)Extracting and Repacking...$(DONE); \
-	mkdir -p Hiddify/app; \
-	unzip -q "$$ZIP_FILE" -d Hiddify/app/; \
+	mkdir -p AKIVPN/app; \
+	unzip -q "$$ZIP_FILE" -d AKIVPN/app/; \
 	rm "$$ZIP_FILE"; \
-	cp "$$LAUNCHER" Hiddify/Hiddify.exe; \
+	cp "$$LAUNCHER" AKIVPN/AKIVPN.exe; \
 	if command -v 7z > /dev/null 2>&1; then \
-	  7z a -tzip -bso0 -bsp0 "$$FILE_NAME.zip" Hiddify; \
+	  7z a -tzip -bso0 -bsp0 "$$FILE_NAME.zip" AKIVPN; \
 	else \
-	  pwsh -NoProfile -Command "Compress-Archive -Path Hiddify -DestinationPath '$$FILE_NAME.zip' -Force"; \
+	  pwsh -NoProfile -Command "Compress-Archive -Path AKIVPN -DestinationPath '$$FILE_NAME.zip' -Force"; \
 	fi; \
-	rm -rf Hiddify; \
+	rm -rf AKIVPN; \
 	$(GREEN)Successful$(DONE)
 
 windows-exe-release:

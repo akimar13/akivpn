@@ -11,7 +11,7 @@
 namespace {
 
 constexpr wchar_t kWindowClass[] = L"FLUTTER_RUNNER_WIN32_WINDOW";
-constexpr wchar_t kWindowTitle[] = L"Hiddify";
+constexpr wchar_t kWindowTitle[] = L"AKIVPN";
 // A copy that started a moment before has the mutex but no window yet.
 constexpr int kWaitForWindowMs = 10000;
 
@@ -39,7 +39,7 @@ HWND FindAppWindow() {
   if (hwnd) {
     return hwnd;
   }
-  HANDLE running = ::OpenMutexW(SYNCHRONIZE, FALSE, L"HiddifyMutex");
+  HANDLE running = ::OpenMutexW(SYNCHRONIZE, FALSE, L"AKIVPNMutex");
   if (!running) {
     return nullptr;
   }

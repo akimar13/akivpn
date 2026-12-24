@@ -75,7 +75,7 @@ case "$(uname -s)" in
   Darwin)
     # one universal app for Apple silicon and Intel
     cpu=universal
-    offer --macos Hiddify-MacOS.dmg "Hiddify.app in /Applications" ;;
+    offer --macos AKIVPN-MacOS.dmg "Hiddify.app in /Applications" ;;
   Linux)
     case "$(uname -m)" in
       x86_64 | amd64) cpu=x64 ;;
@@ -84,12 +84,12 @@ case "$(uname -s)" in
     esac
     # deb and rpm install the VPN service; the AppImage asks for the password at each VPN start
     if has dpkg && has apt-get; then
-      offer --deb "Hiddify-Debian-$cpu.deb" "Debian package (.deb), installed for all users with its VPN service"
+      offer --deb "AKIVPN-Debian-$cpu.deb" "Debian package (.deb), installed for all users with its VPN service"
     fi
     if has dnf || has yum || has zypper; then
-      offer --rpm "Hiddify-rpm-$cpu.rpm" "RPM package (.rpm), installed for all users with its VPN service"
+      offer --rpm "AKIVPN-rpm-$cpu.rpm" "RPM package (.rpm), installed for all users with its VPN service"
     fi
-    offer --appimage "Hiddify-Linux-$cpu.AppImage" "AppImage in ~/.local/bin, for this user only" ;;
+    offer --appimage "AKIVPN-Linux-$cpu.AppImage" "AppImage in ~/.local/bin, for this user only" ;;
   *) die "this installer is for Linux and macOS; other systems: https://github.com/$REPO/releases/tag/$TAG" ;;
 esac
 options=${options%$'\n'}

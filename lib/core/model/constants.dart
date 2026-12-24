@@ -3,25 +3,31 @@ import 'package:hiddify/utils/utils.dart';
 import 'package:material_ui/material_ui.dart';
 
 abstract class Constants {
-  static const appName = "Hiddify";
-  static const githubUrl = "https://github.com/hiddify/hiddify-next";
-  static const licenseUrl = "https://github.com/hiddify/hiddify-app/blob/main/LICENSE.md";
-  static const githubReleasesApiUrl = "https://api.github.com/repos/hiddify/hiddify-app/releases";
-  static const githubLatestReleaseUrl = "https://github.com/hiddify/hiddify-app/releases/latest";
+  static const appName = "AKIVPN";
+  static const githubUrl = "https://github.com/akimar13/akivpn";
+  static const licenseUrl = "https://github.com/akimar13/akivpn/blob/main/LICENSE.md";
+  static const githubReleasesApiUrl = "https://api.github.com/repos/akimar13/akivpn/releases";
+  static const githubLatestReleaseUrl = "https://github.com/akimar13/akivpn/releases/latest";
   static const telegramChannelUrl = "https://t.me/hiddify";
   static const telegramChannelHandle = "@hiddify";
 
   /// Opens the channel in the Telegram app; [telegramChannelUrl] when the app is not there.
   static const telegramChannelAppUrl = "tg://resolve?domain=hiddify";
+  /// Whether the Telegram bot and the mail address below are AKIVPN's own. They are still Hiddify's, so
+  /// the report dialog leaves them out. Not const, as the dialog's tests turn it on.
+  static bool ownReportChannels = false;
+
+  /// Whether the Telegram channel above is AKIVPN's own. Until it is, the app neither offers nor links it.
+  static bool ownTelegramChannel = false;
   static const bugReportEmail = "bug@hiddify.com";
 
   /// The bot that turns a report into an issue; the app starts it with the device's details
   /// (telegram_report_link.dart).
   static const bugReportTelegramBot = "hiddify_issues_bot";
   static const bugReportTelegramName = "@$bugReportTelegramBot";
-  static const bugReportGithubIssueUrl = "https://github.com/hiddify/hiddify-app/issues/new";
-  static const privacyPolicyUrl = "https://hiddify.com/privacy-policy/";
-  static const termsAndConditionsUrl = "https://hiddify.com/terms/";
+  static const bugReportGithubIssueUrl = "https://github.com/akimar13/akivpn/issues/new";
+  static const privacyPolicyUrl = "https://github.com/akimar13/akivpn/blob/main/PRIVACY.md";
+  static const termsAndConditionsUrl = "https://github.com/akimar13/akivpn/blob/main/TERMS.md";
   static const cfWarpPrivacyPolicy = "https://www.cloudflare.com/application/privacypolicy/";
   static const cfWarpTermsOfService = "https://www.cloudflare.com/application/terms/";
 }

@@ -57,24 +57,24 @@ MACOS_GROUP = f"macOS (v{macos_min_version()}+)"
 # are emitted. The label's first word is the badge's left half, the rest its right half.
 ASSET_CATALOG: list[tuple[str, str, str, str, str]] = [
     # Attached by windows-store-sync.yml once the Microsoft Store has signed it.
-    ("Windows", "Hiddify-Windows-Setup-x64.Msix", "MSIX x64", "0078d7", "windows"),
-    ("Windows", "Hiddify-Windows-Setup-x64.exe", "Setup x64", "2d7d9a", "windows"),
-    ("Windows", "Hiddify-Windows-Portable-x64.zip", "Portable x64", "67b7d1", "windows"),
-    ("Android", "Hiddify-Android-universal.apk", "APK Universal", "044d29", "android"),
-    ("Android", "Hiddify-Android-arm64.apk", "APK ARMv8", "168039", "android"),
-    ("Android", "Hiddify-Android-arm7.apk", "APK ARMv7", "45bf55", "android"),
-    ("Android", "Hiddify-Android-x86_64.apk", "APK x64", "96ed89", "android"),
-    (MACOS_GROUP, "Hiddify-MacOS.dmg", "DMG Universal", "ea005e", "apple"),
-    (MACOS_GROUP, "Hiddify-MacOS-Installer.pkg", "PKG Universal", "bc544b", "apple"),
-    ("iOS", "Hiddify-iOS.ipa", "IPA iOS", "0a84ff", "apple"),
-    ("Linux x64", "Hiddify-Linux-x64.AppImage", "AppImage x64", "f84e29", "linux"),
-    ("Linux x64", "Hiddify-Linux-x64.AppImage.tar.gz", "AppImage x64 (tar.gz)", "f84e29", "linux"),
-    ("Linux x64", "Hiddify-Debian-x64.deb", "DebPackage x64", "FF9966", "debian"),
-    ("Linux x64", "Hiddify-rpm-x64.rpm", "RpmPackage x64", "F1B42F", "redhat"),
-    ("Linux ARM64", "Hiddify-Linux-arm64.AppImage", "AppImage ARM64", "f84e29", "linux"),
-    ("Linux ARM64", "Hiddify-Linux-arm64.AppImage.tar.gz", "AppImage ARM64 (tar.gz)", "f84e29", "linux"),
-    ("Linux ARM64", "Hiddify-Debian-arm64.deb", "DebPackage ARM64", "FF9966", "debian"),
-    ("Linux ARM64", "Hiddify-rpm-arm64.rpm", "RpmPackage ARM64", "F1B42F", "redhat"),
+    ("Windows", "AKIVPN-Windows-Setup-x64.Msix", "MSIX x64", "0078d7", "windows"),
+    ("Windows", "AKIVPN-Windows-Setup-x64.exe", "Setup x64", "2d7d9a", "windows"),
+    ("Windows", "AKIVPN-Windows-Portable-x64.zip", "Portable x64", "67b7d1", "windows"),
+    ("Android", "AKIVPN-Android-universal.apk", "APK Universal", "044d29", "android"),
+    ("Android", "AKIVPN-Android-arm64.apk", "APK ARMv8", "168039", "android"),
+    ("Android", "AKIVPN-Android-arm7.apk", "APK ARMv7", "45bf55", "android"),
+    ("Android", "AKIVPN-Android-x86_64.apk", "APK x64", "96ed89", "android"),
+    (MACOS_GROUP, "AKIVPN-MacOS.dmg", "DMG Universal", "ea005e", "apple"),
+    (MACOS_GROUP, "AKIVPN-MacOS-Installer.pkg", "PKG Universal", "bc544b", "apple"),
+    ("iOS", "AKIVPN-iOS.ipa", "IPA iOS", "0a84ff", "apple"),
+    ("Linux x64", "AKIVPN-Linux-x64.AppImage", "AppImage x64", "f84e29", "linux"),
+    ("Linux x64", "AKIVPN-Linux-x64.AppImage.tar.gz", "AppImage x64 (tar.gz)", "f84e29", "linux"),
+    ("Linux x64", "AKIVPN-Debian-x64.deb", "DebPackage x64", "FF9966", "debian"),
+    ("Linux x64", "AKIVPN-rpm-x64.rpm", "RpmPackage x64", "F1B42F", "redhat"),
+    ("Linux ARM64", "AKIVPN-Linux-arm64.AppImage", "AppImage ARM64", "f84e29", "linux"),
+    ("Linux ARM64", "AKIVPN-Linux-arm64.AppImage.tar.gz", "AppImage ARM64 (tar.gz)", "f84e29", "linux"),
+    ("Linux ARM64", "AKIVPN-Debian-arm64.deb", "DebPackage ARM64", "FF9966", "debian"),
+    ("Linux ARM64", "AKIVPN-rpm-arm64.rpm", "RpmPackage ARM64", "F1B42F", "redhat"),
 ]
 
 # The macOS and Linux installer (.github/scripts/make_installer.sh): one row with its command,
@@ -84,7 +84,7 @@ FIRST_GROUPS = ("Windows", "Android")
 
 # Not sent to VirusTotal: it rejects the IPA upload (HTTP 409), and an iOS app cannot
 # run outside the App Store or a sideloading tool anyway.
-NO_VT_SCAN = {"Hiddify-iOS.ipa"}
+NO_VT_SCAN = {"AKIVPN-iOS.ipa"}
 
 ASSET_MARKER = "<!-- ASSET_LINKS -->"
 CHANGELOG_MARKER = "<!-- CHANGELOG -->"
@@ -92,7 +92,7 @@ CHANGELOG_MARKER = "<!-- CHANGELOG -->"
 CHANGELOG_FILE = Path(__file__).resolve().parents[1] / "release_changelog.md"
 TABLE_BEGIN = "<!-- ASSETS:BEGIN -->"
 TABLE_END = "<!-- ASSETS:END -->"
-REPO = "hiddify/hiddify-app"
+REPO = "akimar13/akivpn"
 
 
 def sha256_file(path: Path) -> str:

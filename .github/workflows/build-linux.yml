@@ -91,14 +91,14 @@ jobs:
         run: |
           ls -R dist
           mkdir out
-          mv dist/*/*.AppImage "out/Hiddify-Linux-$ARCH.AppImage"
-          mv dist/*/*.gz       "out/Hiddify-Linux-$ARCH.AppImage.tar.gz"
-          mv dist/*/*.deb      "out/Hiddify-Debian-$ARCH.deb"
-          mv dist/*/*.rpm      "out/Hiddify-rpm-$ARCH.rpm"
+          mv dist/*/*.AppImage "out/AKIVPN-Linux-$ARCH.AppImage"
+          mv dist/*/*.gz       "out/AKIVPN-Linux-$ARCH.AppImage.tar.gz"
+          mv dist/*/*.deb      "out/AKIVPN-Debian-$ARCH.deb"
+          mv dist/*/*.rpm      "out/AKIVPN-rpm-$ARCH.rpm"
           # For AppImageUpdate: the update information in the image (repackage.sh) names this file.
           # Made after the rename, so the file name inside it is the published one.
-          (cd out && zsyncmake -u "Hiddify-Linux-$ARCH.AppImage" -o "Hiddify-Linux-$ARCH.AppImage.zsync" \
-            "Hiddify-Linux-$ARCH.AppImage")
+          (cd out && zsyncmake -u "AKIVPN-Linux-$ARCH.AppImage" -o "AKIVPN-Linux-$ARCH.AppImage.zsync" \
+            "AKIVPN-Linux-$ARCH.AppImage")
 
       - name: Upload the artifact
         if: inputs.release

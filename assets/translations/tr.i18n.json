@@ -1,6 +1,6 @@
 {
   "common": {
-    "appTitle": "Hiddify",
+    "appTitle": "AKIVPN",
     "start": "Başlat",
     "version": "Sürüm",
     "ok": "Tamam",
@@ -98,7 +98,7 @@
   "intro": {
     "banner": "Sınırsız bir internet için ihtiyacınız olan her şey",
     "termsAndPolicyCaution(rich)": "Devam ederek ${tap(@:pages.about.termsAndConditions)} kabul etmiş olursunuz",
-    "info(rich)": "Hiddify tarafından ❤️ ile yapıldı. ${tap_source(Açık kaynak)} ve ${tap_license(Lisans)}"
+    "info(rich)": "AKIVPN (based on Hiddify) tarafından ❤️ ile yapıldı. ${tap_source(Açık kaynak)} ve ${tap_license(Lisans)}"
   },
   "pages": {
     "home": {
@@ -218,7 +218,7 @@
         "share": "Paylaş",
         "edit": "Düzenle",
         "shareTitle": "Proxy'yi paylaş",
-        "configHint": "Yalnızca bu proxy ve üzerinden bağlandığı proxy'ler. Hiddify bunu her yapılandırma gibi içe aktarır.",
+        "configHint": "Yalnızca bu proxy ve üzerinden bağlandığı proxy'ler. AKIVPN bunu her yapılandırma gibi içe aktarır.",
         "editTitle": "Yeni profil olarak düzenle",
         "editMsg": "“${name}” düzenleyebileceğiniz yeni bir profile kopyalanır. Abonelik her güncellemede proxy'lerini değiştirdiği için orijinal olduğu gibi kalır.",
         "editConfirm": "Kopyala ve düzenle",
@@ -238,7 +238,7 @@
         "received": "Telefonundan alındı",
         "from": "Gönderen: $address",
         "page": {
-          "title": "TV'deki Hiddify'a gönder",
+          "title": "TV'deki AKIVPN'a gönder",
           "intro": "Kumandayla yazmadan, dört kısa adımda TV'ye abonelik ekle.",
           "steps": {
             "network": {
@@ -282,7 +282,7 @@
         "failed": "Ekran görüntüsü alınamadı",
         "permission": {
           "title": "Ekran kaydına izin ver",
-          "message": "Sistem Ayarları’nda Hiddify’ı açın.",
+          "message": "Sistem Ayarları’nda AKIVPN’ı açın.",
           "openSettings": "Ayarları aç"
         }
       },
@@ -303,7 +303,7 @@
       "updateSubscriptions": "Abonelikleri güncelle",
       "share": {
         "title": "Profili paylaş",
-        "scanHint": "Bu profili eklemek için başka bir cihazda Hiddify ile tarayın",
+        "scanHint": "Bu profili eklemek için başka bir cihazda AKIVPN ile tarayın",
         "link": "Abonelik bağlantısı",
         "config": "Yapılandırma",
         "configHint": "Bu profilin çalıştığı tam JSON, ayarlarınız dahil",
@@ -458,7 +458,7 @@
         "enableAnalyticsMsg": "Uygulamayı iyileştirmeye yardımcı olmak için cihazınızdan analiz ve kilitlenme raporları gönderin",
         "dynamicNotification": "Hızı bildirimde göster",
         "externalControl": "Diğer uygulamalardan kontrol",
-        "externalControlMsg": "Kısayollar, Tasker ve diğer uygulamalar VPN’i bağlayıp kesebilir. Kapalıyken yalnızca Hiddify’ı açarlar.",
+        "externalControlMsg": "Kısayollar, Tasker ve diğer uygulamalar VPN’i bağlayıp kesebilir. Kapalıyken yalnızca AKIVPN’ı açarlar.",
         "hapticFeedback": "Dokunsal geri bildirim",
         "alwaysOnVpn": "Her zaman açık VPN",
         "actionAtClosing": "Pencere kapatılırken",
@@ -976,7 +976,7 @@
       "updateNow": "Şimdi güncelle",
       "downloading": "İndiriliyor…",
       "installing": "Yükleyici başlatılıyor…",
-      "allowInstall": "Açılan ayarlarda Hiddify'ın uygulama yüklemesine izin verin, sonra tekrar deneyin.",
+      "allowInstall": "Açılan ayarlarda AKIVPN'ın uygulama yüklemesine izin verin, sonra tekrar deneyin.",
       "ready": "Güncelleme indirildi ve yüklenmeye hazır.",
       "install": "Yükle",
       "failed": "Güncelleme yüklenemedi.",
@@ -1025,7 +1025,7 @@
         "someApps": "Tarayıcılar ve çoğu uygulama",
         "switched": "Sistem proxy'si moduna geçildi. Bunu Ayarlar'dan değiştirebilirsiniz.",
         "waitingTitle": "Yönetici izni bekleniyor",
-        "waitingMsg": "Hiddify, VPN modunu onaylamanızı bekliyor.",
+        "waitingMsg": "AKIVPN, VPN modunu onaylamanızı bekliyor.",
         "waitingWhere": "Açılan pencerede:",
         "waitingWindows": "“Evet”e tıklayın.",
         "waitingMac": "Mac parolanızı girin ve onaylayın.",
@@ -1042,22 +1042,22 @@
         "helpProsTitle": "Artıları",
         "helpConsTitle": "Dikkat edin",
         "helpVpn": {
-          "what": "Hiddify bilgisayarınıza sanal bir ağ ekler ve her uygulamanın internet trafiği kendiliğinden bunun üzerinden geçer: tarayıcılar, Telegram, oyunlar, güncellemeler ve diğerleri. Her uygulamada ayrıca bir şey ayarlamanız gerekmez.",
+          "what": "AKIVPN bilgisayarınıza sanal bir ağ ekler ve her uygulamanın internet trafiği kendiliğinden bunun üzerinden geçer: tarayıcılar, Telegram, oyunlar, güncellemeler ve diğerleri. Her uygulamada ayrıca bir şey ayarlamanız gerekmez.",
           "pros": [
-            "Her uygulama Hiddify üzerinden geçer, uygulamalarda ayar yapmak gerekmez.",
+            "Her uygulama AKIVPN üzerinden geçer, uygulamalarda ayar yapmak gerekmez.",
             "Telegram ve oyunlar gibi proxy ayarlarını yok sayan uygulamalar da çalışır.",
-            "Ad sorguları (DNS) de Hiddify üzerinden geçer, bu yüzden bu yolla engellenen siteler de açılır."
+            "Ad sorguları (DNS) de AKIVPN üzerinden geçer, bu yüzden bu yolla engellenen siteler de açılır."
           ],
           "cons": [
-            "İlk seferde bilgisayarınız, Hiddify'ın arka plan hizmetini yüklemek için yönetici izni ister. Sonrasında sormadan bağlanır.",
+            "İlk seferde bilgisayarınız, AKIVPN'ın arka plan hizmetini yüklemek için yönetici izni ister. Sonrasında sormadan bağlanır.",
             "Kullanırken diğer VPN uygulamalarını kapatın: ikisi aynı anda birbirini engeller."
           ]
         },
         "helpSystemProxy": {
-          "what": "Hiddify bilgisayarınızın proxy ayarını değiştirir. Web tarayıcıları gibi bu ayarı izleyen uygulamalar trafiğini Hiddify üzerinden gönderir; diğerleri Hiddify kapalıymış gibi doğrudan bağlanır.",
+          "what": "AKIVPN bilgisayarınızın proxy ayarını değiştirir. Web tarayıcıları gibi bu ayarı izleyen uygulamalar trafiğini AKIVPN üzerinden gönderir; diğerleri AKIVPN kapalıymış gibi doğrudan bağlanır.",
           "pros": [
             "Yönetici izni gerekmez.",
-            "Açıp kapatması hızlıdır ve bağlantıyı kestiğinizde Hiddify ayarı eski haline getirir.",
+            "Açıp kapatması hızlıdır ve bağlantıyı kestiğinizde AKIVPN ayarı eski haline getirir.",
             "Bilgisayarınızdaki diğer ağ araçlarıyla birlikte çalışır."
           ],
           "cons": [
@@ -1158,16 +1158,16 @@
       "scrubSecrets": "IP'ler, alan adları ve anahtarlar kaldırılıyor",
       "encryptingLogs": "Günlükler şifreleniyor",
       "notEncrypted": "Günlükler şifrelenmedi",
-      "title": "Hiddify geçen sefer çöktü",
+      "title": "AKIVPN geçen sefer çöktü",
       "msg": "Düzeltebilmemiz için rapor gönderin. Günlükler de eklenir.",
-      "closedByDeviceTitle": "Cihazınız Hiddify’ı kapattı",
-      "closedByDeviceMsg": "VPN durdu, ancak bu bir çökme değildi. Açık kalması için Hiddify’da pil tasarrufunu kapatın ve telefonunuzda varsa otomatik başlatmaya izin verin.",
+      "closedByDeviceTitle": "Cihazınız AKIVPN’ı kapattı",
+      "closedByDeviceMsg": "VPN durdu, ancak bu bir çökme değildi. Açık kalması için AKIVPN’da pil tasarrufunu kapatın ve telefonunuzda varsa otomatik başlatmaya izin verin.",
       "closedByDeviceSteps": {
         "msg": "VPN de durdu. Bu bir çökme değildi. Açık kalmasına yardımcı olmak için:",
         "recents": "Son uygulamalarda tutun",
-        "recentsMsg": "Hiddify’ı kaydırarak kapatmayın veya orada kilitleyin.",
+        "recentsMsg": "AKIVPN’ı kaydırarak kapatmayın veya orada kilitleyin.",
         "battery": "Pil",
-        "batteryMsg": "Hiddify’ın sınırsız çalışmasına izin verin.",
+        "batteryMsg": "AKIVPN’ın sınırsız çalışmasına izin verin.",
         "batteryButton": "Optimizasyonu kapat",
         "autostart": "Otomatik başlatma",
         "autostartMsg": "Telefonunuzda bu ayar varsa izin verin.",
@@ -1175,16 +1175,16 @@
         "sendReport": "Rapor gönder",
         "dontShowAgain": "Bir daha gösterme"
       },
-      "sendHiddify": "Hiddify'a gönder",
+      "sendHiddify": "AKIVPN'a gönder",
       "sendHiddifyMsg": "Uygulama raporu kendisi yükler",
       "sent": "Rapor gönderildi. Teşekkürler!",
       "sendFailed": "Rapor gönderilemedi. Bunun yerine e-posta veya Telegram'ı deneyin.",
-      "subject": "Hiddify çökme raporu",
+      "subject": "AKIVPN çökme raporu",
       "problemTitle": "Sorun bildir",
       "problemMsg": "Neyin ters gittiğini anlatın. Günlükler de eklenir.",
       "description": "Ne oldu? (isteğe bağlı)",
       "descriptionHint": "Ne yaptınız, ne bekliyordunuz, bunun yerine ne gördünüz",
-      "problemSubject": "Hiddify sorun raporu",
+      "problemSubject": "AKIVPN sorun raporu",
       "back": "Geri",
       "chooseHow": "Nasıl göndermek istersiniz?",
       "steps": {
@@ -1207,8 +1207,8 @@
         "openGithubMsg": "GitHub'da oturum açın. Açıklamanız, platform, sürüm ve sisteminiz doldurulmuş durumda.",
         "openGithubButton": "GitHub'ı aç",
         "dropInIssue": "Raporu ekleyip Create'e basın",
-        "telegramPrivate": "Gizli: raporu yalnızca Hiddify destek ekibi görür.",
-        "emailPrivate": "Gizli: raporu yalnızca Hiddify ekibi okur.",
+        "telegramPrivate": "Gizli: raporu yalnızca AKIVPN destek ekibi görür.",
+        "emailPrivate": "Gizli: raporu yalnızca AKIVPN ekibi okur.",
         "attachInChat": "Raporu bot sohbetine ekleyip gönderin",
         "attachHow": "Dosyayı içeri sürükleyin ya da ataş simgesini kullanın",
         "dropInIssueHow": "Dosyayı Additional Context alanına sürükleyin ya da o kutunun altındaki çubuğa dokunun",
@@ -1222,7 +1222,7 @@
         "step1Msg": "Sonra kendiliğinden kapanır",
         "step2": "Yeniden bağlanın ve sorunu tekrarlayın",
         "step2Msg": "Sorun çıktığında ne yaptıysanız aynısını yapın",
-        "step2Connected": "Hiddify kayda başlamak için kendiliğinden yeniden bağlanır. Şimdi daha önce ters giden şeyi tekrarlayın.",
+        "step2Connected": "AKIVPN kayda başlamak için kendiliğinden yeniden bağlanır. Şimdi daha önce ters giden şeyi tekrarlayın.",
         "step3": "Buraya dönün ve raporunuzu gönderin",
         "step3Msg": "“Sorun bildir”i yeniden açın ve ne gördüğünüzü anlatın",
         "privacy": "Cihazınızdan bir şey çıkmadan önce IP'ler, alan adları ve anahtarlar kaldırılır. $minutes dakika sonra günlükler normale döner.",
@@ -1298,7 +1298,7 @@
         "Uygulamanın proxy ayarlarını açın",
         "SOCKS5 veya HTTP seçin",
         "Aşağıdaki değerleri girin · kopyalamak için dokunun",
-        "Hiddify'ı bağlı tutun"
+        "AKIVPN'ı bağlı tutun"
       ],
       "hint": "Proxy modu · nasıl kullanılır",
       "setPassword": "Parola belirle",
@@ -1319,21 +1319,21 @@
     },
     "dbNewerThanApp": {
       "title": "Kayıtlı veriler daha yeni bir sürümden",
-      "msg": "Profilleriniz ve ayarlarınız Hiddify'ın daha yeni bir sürümü tarafından kaydedildi ve bu eski sürüm bunları okuyamıyor. Korumak için en son sürümü yükleyin veya bu sürümü kullanmak için silin.",
+      "msg": "Profilleriniz ve ayarlarınız AKIVPN'ın daha yeni bir sürümü tarafından kaydedildi ve bu eski sürüm bunları okuyamıyor. Korumak için en son sürümü yükleyin veya bu sürümü kullanmak için silin.",
       "deleteData": "Verileri sil",
       "deleteConfirm": "Kayıtlı veriler silinir. Abonelikleriniz ve yerel profilleriniz mümkün olduğunca geri eklenir; daha yeni sürümün kaydettiği diğer her şey kaybolur.",
       "downloadLatest": "En son sürümü indir"
     },
     "dbBroken": {
       "title": "Kayıtlı veriler açılamıyor",
-      "msg": "Hiddify kayıtlı profillerini açamadı. Baştan başlamak için kayıtlı verileri silin: abonelikleriniz ve yerel profilleriniz mümkün olduğunca geri eklenir, ayarlarınız korunur.",
+      "msg": "AKIVPN kayıtlı profillerini açamadı. Baştan başlamak için kayıtlı verileri silin: abonelikleriniz ve yerel profilleriniz mümkün olduğunca geri eklenir, ayarlarınız korunur.",
       "wipeData": "Verileri sil",
-      "wipeConfirm": "Kayıtlı veriler silinir ve Hiddify baştan başlar. Hâlâ okunabilen profiller geri eklenir; gerisi kurtarılamaz.",
+      "wipeConfirm": "Kayıtlı veriler silinir ve AKIVPN baştan başlar. Hâlâ okunabilen profiller geri eklenir; gerisi kurtarılamaz.",
       "copyError": "Hatayı kopyala"
     },
     "telegramChannel": {
-      "title": "Telegram'da Hiddify'a katılın",
-      "msg": "Haberler, yeni sürümler ve bağlı kalma ipuçları için resmi Hiddify kanalını takip edin.",
+      "title": "Telegram'da AKIVPN'a katılın",
+      "msg": "Haberler, yeni sürümler ve bağlı kalma ipuçları için resmi AKIVPN kanalını takip edin.",
       "join": "Kanala katıl"
     }
   },
@@ -1355,7 +1355,7 @@
     "reconnectMsg": "Değişiklikleri uygulamak için yeniden bağlanılıyor…",
     "forwarding": {
       "title": "Windows’taki IP iletme VPN’i engelliyor",
-      "message": "“${adapter}” için açık. Kapatırsanız bu bağdaştırıcıdaki mobil etkin nokta ve internet paylaşımı durur. Bağlantıyı kestiğinizde Hiddify yeniden açar.",
+      "message": "“${adapter}” için açık. Kapatırsanız bu bağdaştırıcıdaki mobil etkin nokta ve internet paylaşımı durur. Bağlantıyı kestiğinizde AKIVPN yeniden açar.",
       "turnOff": "Kapat",
       "failed": "IP iletme kapatılamadı. Windows Ayarları’nda mobil etkin noktayı kapatıp yeniden deneyin."
     },

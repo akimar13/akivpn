@@ -52,7 +52,7 @@ runs:
           mv "$dir"* out/
         done
         # The Mac App Store build goes to TestFlight only: a user cannot install it from a download.
-        rm -fv out/Hiddify-MacOS-AppStore.*
+        rm -fv out/AKIVPN-MacOS-AppStore.*
         if [[ "$ATTACH_ANDROID_BUNDLE" != 'true' ]]; then
           rm -fv out/hiddify-android-market.aab
         fi

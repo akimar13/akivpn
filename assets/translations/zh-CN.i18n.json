@@ -1,6 +1,6 @@
 {
   "common": {
-    "appTitle": "Hiddify",
+    "appTitle": "AKIVPN",
     "start": "开始",
     "version": "版本",
     "ok": "确定",
@@ -98,7 +98,7 @@
   "intro": {
     "banner": "畅享无限制网络的所需一切",
     "termsAndPolicyCaution(rich)": "继续即表示您同意 ${tap(@:pages.about.termsAndConditions)}",
-    "info(rich)": "由 Hiddify 用 ❤️ 制作。${tap_source(开源)} 和 ${tap_license(许可证)}"
+    "info(rich)": "由 AKIVPN (based on Hiddify) 用 ❤️ 制作。${tap_source(开源)} 和 ${tap_license(许可证)}"
   },
   "pages": {
     "home": {
@@ -220,7 +220,7 @@
         "share": "分享",
         "edit": "编辑",
         "shareTitle": "分享代理",
-        "configHint": "仅包含这个代理，以及它所经过的代理。Hiddify 会像导入其他配置一样导入它。",
+        "configHint": "仅包含这个代理，以及它所经过的代理。AKIVPN 会像导入其他配置一样导入它。",
         "editTitle": "作为新配置文件编辑",
         "editMsg": "“${name}”会被复制到一个可编辑的新配置文件。原件保持不变，因为订阅每次更新都会替换其中的代理。",
         "editConfirm": "复制并编辑",
@@ -257,7 +257,7 @@
         "received": "收到来自手机的内容",
         "from": "来自 $address",
         "page": {
-          "title": "发送到电视上的 Hiddify",
+          "title": "发送到电视上的 AKIVPN",
           "intro": "只需四步即可把订阅添加到电视，无需用遥控器输入。",
           "steps": {
             "network": {
@@ -299,7 +299,7 @@
         "failed": "无法截取屏幕",
         "permission": {
           "title": "允许屏幕录制",
-          "message": "请在“系统设置”中开启 Hiddify。",
+          "message": "请在“系统设置”中开启 AKIVPN。",
           "openSettings": "打开设置"
         }
       },
@@ -320,7 +320,7 @@
       "updateSubscriptions": "更新订阅",
       "share": {
         "title": "分享配置文件",
-        "scanHint": "在另一台设备上用 Hiddify 扫描，即可添加此配置文件",
+        "scanHint": "在另一台设备上用 AKIVPN 扫描，即可添加此配置文件",
         "link": "订阅链接",
         "config": "配置",
         "configHint": "此配置文件运行时使用的完整 JSON，包含您的设置",
@@ -484,7 +484,7 @@
         "enableAnalyticsMsg": "从您的设备发送分析数据和崩溃报告，帮助改进应用",
         "dynamicNotification": "在通知中显示速度",
         "externalControl": "允许其他应用控制",
-        "externalControlMsg": "快捷方式、Tasker 和其他应用可以连接和断开 VPN。关闭后，它们只会打开 Hiddify。",
+        "externalControlMsg": "快捷方式、Tasker 和其他应用可以连接和断开 VPN。关闭后，它们只会打开 AKIVPN。",
         "hapticFeedback": "触觉反馈",
         "alwaysOnVpn": "始终开启 VPN",
         "actionAtClosing": "关闭窗口时",
@@ -1015,7 +1015,7 @@
       "updateNow": "立即更新",
       "downloading": "正在下载…",
       "installing": "正在启动安装程序…",
-      "allowInstall": "请在打开的设置中允许 Hiddify 安装应用,然后重试。",
+      "allowInstall": "请在打开的设置中允许 AKIVPN 安装应用,然后重试。",
       "ready": "更新已下载，可以安装。",
       "install": "安装",
       "failed": "无法安装更新。",
@@ -1064,7 +1064,7 @@
         "someApps": "浏览器和大多数应用",
         "switched": "已切换到系统代理模式。您可以在设置中更改。",
         "waitingTitle": "正在等待管理员权限",
-        "waitingMsg": "Hiddify 正在等待你允许 VPN 模式。",
+        "waitingMsg": "AKIVPN 正在等待你允许 VPN 模式。",
         "waitingWhere": "在打开的窗口中：",
         "waitingWindows": "点击“是”。",
         "waitingMac": "输入您的 Mac 密码并确认。",
@@ -1081,22 +1081,22 @@
         "helpProsTitle": "优点",
         "helpConsTitle": "注意事项",
         "helpVpn": {
-          "what": "Hiddify 会在您的电脑上添加一个虚拟网络，所有应用的网络流量都会自动经过它：浏览器、Telegram、游戏、更新程序等。无需在每个应用中单独设置。",
+          "what": "AKIVPN 会在您的电脑上添加一个虚拟网络，所有应用的网络流量都会自动经过它：浏览器、Telegram、游戏、更新程序等。无需在每个应用中单独设置。",
           "pros": [
-            "所有应用都经过 Hiddify，无需在每个应用中设置。",
+            "所有应用都经过 AKIVPN，无需在每个应用中设置。",
             "忽略代理设置的应用，如 Telegram 和游戏，也能正常使用。",
-            "域名解析 (DNS) 也经过 Hiddify，因此通过这种方式被封锁的网站也能打开。"
+            "域名解析 (DNS) 也经过 AKIVPN，因此通过这种方式被封锁的网站也能打开。"
           ],
           "cons": [
-            "第一次使用时，电脑会请求管理员权限，用于安装 Hiddify 后台服务。之后连接时不再询问。",
+            "第一次使用时，电脑会请求管理员权限，用于安装 AKIVPN 后台服务。之后连接时不再询问。",
             "使用期间请关闭其他 VPN 应用：两个同时运行会互相干扰。"
           ]
         },
         "helpSystemProxy": {
-          "what": "Hiddify 会更改电脑的代理设置。遵循该设置的应用，如网页浏览器，会通过 Hiddify 发送流量；其余应用则直接连接，就像 Hiddify 没有开启一样。",
+          "what": "AKIVPN 会更改电脑的代理设置。遵循该设置的应用，如网页浏览器，会通过 AKIVPN 发送流量；其余应用则直接连接，就像 AKIVPN 没有开启一样。",
           "pros": [
             "无需管理员权限。",
-            "开启和关闭都很快，断开连接时 Hiddify 会还原该设置。",
+            "开启和关闭都很快，断开连接时 AKIVPN 会还原该设置。",
             "可与电脑上的其他网络工具共存。"
           ],
           "cons": [
@@ -1198,16 +1198,16 @@
       "scrubSecrets": "正在移除 IP、域名和密钥",
       "encryptingLogs": "正在加密日志",
       "notEncrypted": "日志未加密",
-      "title": "Hiddify 上次崩溃了",
+      "title": "AKIVPN 上次崩溃了",
       "msg": "发送报告，帮我们修复问题。日志会一并附上。",
-      "closedByDeviceTitle": "设备关闭了 Hiddify",
-      "closedByDeviceMsg": "VPN 已停止，但这并非应用崩溃。要使其保持开启，请为 Hiddify 关闭省电限制；如果手机有自启动设置，请允许自启动。",
+      "closedByDeviceTitle": "设备关闭了 AKIVPN",
+      "closedByDeviceMsg": "VPN 已停止，但这并非应用崩溃。要使其保持开启，请为 AKIVPN 关闭省电限制；如果手机有自启动设置，请允许自启动。",
       "closedByDeviceSteps": {
         "msg": "VPN 也已停止。这并非应用崩溃。要帮助它保持开启：",
         "recents": "保留在最近任务中",
-        "recentsMsg": "不要划掉 Hiddify，或在那里将其锁定。",
+        "recentsMsg": "不要划掉 AKIVPN，或在那里将其锁定。",
         "battery": "电池",
-        "batteryMsg": "让 Hiddify 不受限制地运行。",
+        "batteryMsg": "让 AKIVPN 不受限制地运行。",
         "batteryButton": "关闭优化",
         "autostart": "自启动",
         "autostartMsg": "如果手机有此设置，请允许。",
@@ -1215,16 +1215,16 @@
         "sendReport": "发送报告",
         "dontShowAgain": "不再显示"
       },
-      "sendHiddify": "发送给 Hiddify",
+      "sendHiddify": "发送给 AKIVPN",
       "sendHiddifyMsg": "应用会自行上传报告",
       "sent": "报告已发送。谢谢！",
       "sendFailed": "无法发送报告。请改用邮件或 Telegram。",
-      "subject": "Hiddify 崩溃报告",
+      "subject": "AKIVPN 崩溃报告",
       "problemTitle": "报告问题",
       "problemMsg": "告诉我们哪里出了问题。日志会一并附上。",
       "description": "发生了什么？（可选）",
       "descriptionHint": "你做了什么、期望什么、实际看到了什么",
-      "problemSubject": "Hiddify 问题报告",
+      "problemSubject": "AKIVPN 问题报告",
       "back": "返回",
       "chooseHow": "你想怎么发送？",
       "steps": {
@@ -1247,8 +1247,8 @@
         "openGithubMsg": "登录 GitHub。你的描述、平台、版本和系统信息已填好。",
         "openGithubButton": "打开 GitHub",
         "dropInIssue": "附上报告并点击 Create",
-        "telegramPrivate": "私密：只有 Hiddify 支持团队能看到报告。",
-        "emailPrivate": "私密：只有 Hiddify 团队会阅读报告。",
+        "telegramPrivate": "私密：只有 AKIVPN 支持团队能看到报告。",
+        "emailPrivate": "私密：只有 AKIVPN 团队会阅读报告。",
         "attachInChat": "在机器人聊天中附上报告并发送",
         "attachHow": "把文件拖进来，或使用回形针",
         "dropInIssueHow": "把文件拖到 Additional Context，或点按该框下方的栏",
@@ -1262,7 +1262,7 @@
         "step1Msg": "之后会自动关闭",
         "step2": "重新连接并让问题再次出现",
         "step2Msg": "完全照出问题时的操作再做一遍",
-        "step2Connected": "Hiddify 会自动重新连接以开始记录。现在重复之前出问题的操作。",
+        "step2Connected": "AKIVPN 会自动重新连接以开始记录。现在重复之前出问题的操作。",
         "step3": "回到这里发送报告",
         "step3Msg": "再次打开“报告问题”，描述你看到的情况",
         "privacy": "任何内容离开你的设备前，IP、域名和密钥都会被移除。$minutes 分钟后日志恢复正常。",
@@ -1338,7 +1338,7 @@
         "打开应用的代理设置",
         "选择 SOCKS5 或 HTTP",
         "填写下方的值 · 点按即可复制",
-        "保持 Hiddify 连接"
+        "保持 AKIVPN 连接"
       ],
       "hint": "代理模式 · 使用说明",
       "setPassword": "设置密码",
@@ -1359,21 +1359,21 @@
     },
     "dbNewerThanApp": {
       "title": "已保存的数据来自更新的版本",
-      "msg": "您的配置文件和设置是由更新版本的 Hiddify 保存的，此旧版本无法读取。请安装最新版本以保留它们，或删除它们以使用此版本。",
+      "msg": "您的配置文件和设置是由更新版本的 AKIVPN 保存的，此旧版本无法读取。请安装最新版本以保留它们，或删除它们以使用此版本。",
       "deleteData": "清除数据",
       "deleteConfirm": "已保存的数据将被清除。您的订阅和本地配置文件会尽可能重新添加；更新版本保存的其他内容将会丢失。",
       "downloadLatest": "下载最新版本"
     },
     "dbBroken": {
       "title": "无法打开已保存的数据",
-      "msg": "Hiddify 无法打开已保存的配置文件。请清除已保存的数据后重新开始：您的订阅和本地配置文件会尽可能重新添加，设置会保留。",
+      "msg": "AKIVPN 无法打开已保存的配置文件。请清除已保存的数据后重新开始：您的订阅和本地配置文件会尽可能重新添加，设置会保留。",
       "wipeData": "清除数据",
-      "wipeConfirm": "已保存的数据将被清除，Hiddify 会重新开始。仍可读取的配置文件会重新添加；其余的无法恢复。",
+      "wipeConfirm": "已保存的数据将被清除，AKIVPN 会重新开始。仍可读取的配置文件会重新添加；其余的无法恢复。",
       "copyError": "复制错误"
     },
     "telegramChannel": {
-      "title": "加入 Hiddify Telegram 频道",
-      "msg": "关注 Hiddify 官方频道，获取新闻、新版本和保持连接的技巧。",
+      "title": "加入 AKIVPN Telegram 频道",
+      "msg": "关注 AKIVPN 官方频道，获取新闻、新版本和保持连接的技巧。",
       "join": "加入频道"
     }
   },
@@ -1395,7 +1395,7 @@
     "reconnectMsg": "正在重新连接以应用更改…",
     "forwarding": {
       "title": "Windows 的 IP 转发阻断了 VPN",
-      "message": "“${adapter}”已开启 IP 转发。关闭后，该网卡上的移动热点和 Internet 共享会停止。断开连接时，Hiddify 会重新开启它。",
+      "message": "“${adapter}”已开启 IP 转发。关闭后，该网卡上的移动热点和 Internet 共享会停止。断开连接时，AKIVPN 会重新开启它。",
       "turnOff": "关闭",
       "failed": "无法关闭 IP 转发。请在 Windows 设置中关闭移动热点，然后重试。"
     },

@@ -1,3 +1,11 @@
+# AKIVPN
+
+AKIVPN is a modified version of [Hiddify](https://github.com/hiddify/hiddify-app), changed since
+December 2026 (name, identifiers, links, report channels). It is not made or endorsed by the Hiddify
+team. Licensed under [GPL-3.0](LICENSE.md), like the original. Hiddify's own README follows.
+
+---
+
 <div dir="ltr" align=center>
 
 [**فارسی 🇮🇷**](README_fa.md) / [**Русский 🇷🇺**](README_ru.md) / [**简体中文 🇨🇳**](README_cn.md) / [**日本語 🇯🇵**](README_ja.md) / [**Português-BR 🇧🇷**](README_br.md) / [**ไทย 🇹🇭**](README_th.md)

@@ -179,7 +179,7 @@ output.chmod(0o755)
         self.assertEqual(record["arch"], machine)
         self.assertEqual(record["arguments"], [
             "--no-appstream", "-u",
-            f"gh-releases-zsync|hiddify|hiddify-app|latest|Hiddify-Linux-{release_arch}.AppImage.zsync",
+            f"gh-releases-zsync|hiddify|hiddify-app|latest|AKIVPN-Linux-{release_arch}.AppImage.zsync",
         ])
         self.assertFalse(record["bundled_cpp"])
         self.assertFalse(record["stale_marker"])

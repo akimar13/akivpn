@@ -20,7 +20,7 @@ if [[ ! -d "$output_dir" ]]; then
 fi
 output_dir=$(cd -- "$output_dir" && pwd)
 
-# The image is rebuilt for the build machine's CPU. CI publishes it as Hiddify-Linux-<x64|arm64>.AppImage
+# The image is rebuilt for the build machine's CPU. CI publishes it as AKIVPN-Linux-<x64|arm64>.AppImage
 # (build-linux.yml), with a .zsync next to it: the update information below names that file.
 machine=$(uname -m)
 case "$machine" in
@@ -32,7 +32,7 @@ case "$machine" in
         ;;
 esac
 # AppImageUpdate and AppImage managers read it from the image: the newest full GitHub release.
-update_info="gh-releases-zsync|hiddify|hiddify-app|latest|Hiddify-Linux-$release_arch.AppImage.zsync"
+update_info="gh-releases-zsync|hiddify|hiddify-app|latest|AKIVPN-Linux-$release_arch.AppImage.zsync"
 
 # Hiddify.AppImage is this script's own output from an earlier run of the same version.
 shopt -s nullglob
